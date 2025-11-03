@@ -1,6 +1,11 @@
 # Simple MCP Server
 
 A simple Model Context Protocol (MCP) server example that demonstrates basic MCP functionality.
+
+<a href="https://glama.ai/mcp/servers/@shaleen-wonder-ent/simple-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@shaleen-wonder-ent/simple-mcp-server/badge" alt="Simple Server MCP server" />
+</a>
+
 ## What it does
 
 This MCP server provides three basic tools:
@@ -117,4 +122,3 @@ This project is set up with:
 - Zod for runtime type validation
 - MCP SDK for protocol compliance
 - ES modules support
-
